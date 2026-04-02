@@ -5,3 +5,4 @@ __pycache__/
 *.pyc
 .trading_cli_session.json
 .DS_Store
+.venv
